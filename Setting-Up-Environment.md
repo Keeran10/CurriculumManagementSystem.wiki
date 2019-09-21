@@ -19,10 +19,10 @@
 - `localhost:8080`: access to Spring back-end.<br>
 ![8080](https://user-images.githubusercontent.com/19395031/63628247-6edc0980-c5d9-11e9-8881-3b9deee0164c.png)
 - `localhost:4200`: access to Angular front-end.<br>
-![9090](https://user-images.githubusercontent.com/19395031/63628198-21f83300-c5d9-11e9-826d-a5a4fcbcf73b.png)
+![angular](https://user-images.githubusercontent.com/19395031/65375345-61f71800-dc62-11e9-8ffb-356d322afa76.png)
 - `hostname:port=localhost:3306; username=soen490; pw=soen490`: access to MySQL in Workbench<br>
 ![workbench_connection](https://user-images.githubusercontent.com/19395031/63640692-51f31500-c671-11e9-93e5-caab86782452.png)<br>
-![workbench_connected](https://user-images.githubusercontent.com/19395031/63640697-5d464080-c671-11e9-874c-1d0ba2586326.png)
+![workbench_connected](https://user-images.githubusercontent.com/19395031/65375365-9a96f180-dc62-11e9-9f23-ead0877e7069.png)
 
 7. Other useful Docker commands:
 - `docker images`: displays all your images.
