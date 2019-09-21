@@ -28,5 +28,6 @@
 - `docker images`: displays all your images.
 - `docker ps -a`: displays all your containers.
 - `docker rm container_id`: removes container with given id.
-- `docker rmi image_id`: removes image with given id.    
+- `docker rmi image_id`: removes image with given id.
+- `docker rm -vf $(docker ps -a -q)`: remove all containers & its volumes.    
 - `docker rmi -f $(docker images -a -q)`: remove all images
