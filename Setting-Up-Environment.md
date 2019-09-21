@@ -1,6 +1,6 @@
 1. Clone the repository: `git clone https://github.com/Keeran10/CMS.git`
 
-2. Open in IDE and execute `mvn clean install` in terminal (make sure you have a `target/cms-api.jar` in `root`).
+2. Open in IDE and execute `mvn clean install` in terminal. Make sure you have a `target/cms-api.jar` in `root`.
 
 3. Download Docker for your respective OS (if you don't have Windows 10 pro, download **Docker-Toolbox**).
 
