@@ -30,7 +30,7 @@ Under no circumstances should commits diverge from the above template. If you ha
 
 
 
-3) When you are assigned a task in a `story` issue (or through slack polls), create your own task issue for that story. In the description section of your task issue, reference the story issue number and add the *priority, risk and SP*. For the label, follow point 1). 
+3) When you are assigned a task in a `story` issue (or through slack polls), create your own task issue for that story. In the description section of your task, reference the **story issue number** and add the **priority, risk and SP**. Add the appropriate label (follow point #1) and milestone (iteration number) through the right-side menu.
 
 ![task_des](https://user-images.githubusercontent.com/19395031/65390530-fe3a2100-dd2d-11e9-814f-2967af839fd0.png)
 
