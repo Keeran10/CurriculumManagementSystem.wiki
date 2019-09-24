@@ -18,7 +18,7 @@ Under no circumstances should commits diverge from the above template. If you ha
 
 ### Issues 
 
-1) The issue with the user story will have the label `story`. These stories issue will be split into several other issues with the label `story_title`. So our first user story named `Risk Mitigation` will have the `story` label while its task issues will have label `risk mitigation`.  
+1) The issue with the user story will have the label `story`. These story issues will be split into several other issues with the label `story_title`. So our first user story named `Risk Mitigation` will have the `story` label while its task issues will have label `risk mitigation`.  
 
 ![issue_format](https://user-images.githubusercontent.com/19395031/65390551-3d687200-dd2e-11e9-865a-9e7fdbb5f338.png)
 
