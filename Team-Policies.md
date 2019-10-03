@@ -18,7 +18,49 @@ Under no circumstances should commits diverge from the above template. If you ha
 
 ### Issues 
 
-Refer to the issue **Course Search #21**. Use it as a template for all future issue creations. Note that issues should be stories and labels should be the name of the features related to that story.
+Use this template for all future issue creations. Note that issues should be stories and labels should be features:
 
+_**As a X, I would like Y so I can accomplish Z.**_
+
+The following is required to complete this story:
+
+1. front-end implementation
+2. back-end implementation
+3. test-cases
+4. demo-steps
+5. stakeholder sign-off
+
+[Risk: ]
+[Priority: ]
+
+-------------------------------------------------------------------------------------------------------------
+
+**Front-End**
+
+
+[SP: ]
+[Ideal-Time: ]
+
+-------------------------------------------------------------------------------------------------------------
+
+**Back-End**
+
+
+[SP: ]
+[Ideal-Time: ]
+
+-------------------------------------------------------------------------------------------------------------
+
+**Demo-steps & Acceptance-test**
+This test characterizes the desired behaviour for this story, with the most appropriate steps to take.
+
+| Step | Description | Expected Output | Actual Output | Result |
+| ---- | ----------- | --------------- | ------------- | ------ |
+| 1 | |  | |
+| 2 | |  | |
+| 3 | |  | |
+| 4 | |  | |
+| 5 | |  | |
+| 6 | |  | |
 ***
 
