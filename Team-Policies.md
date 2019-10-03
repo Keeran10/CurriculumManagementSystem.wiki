@@ -58,9 +58,6 @@ This test characterizes the desired behaviour for this story, with the most appr
 | ---- | ----------- | --------------- | ------------- | ------ |
 | 1 | |  | |
 | 2 | |  | |
-| 3 | |  | |
-| 4 | |  | |
-| 5 | |  | |
-| 6 | |  | |
+
 ***
 
