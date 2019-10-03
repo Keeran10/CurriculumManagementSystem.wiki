@@ -38,6 +38,7 @@ The following is required to complete this story:
 **Front-End**
 - [ ] task
 - [ ] task
+
 [SP: ]
 [Ideal-Time: ]
 
@@ -46,6 +47,7 @@ The following is required to complete this story:
 **Back-End**
 - [ ] task
 - [ ] task
+
 [SP: ]
 [Ideal-Time: ]
 
