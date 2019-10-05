@@ -1,0 +1,11 @@
+Course Search Page
+
+![](https://i.imgur.com/8DzKsW3.png)
+
+Course Edit Page
+
+![](https://i.imgur.com/j6f1kSz.png)
+
+Approval Pipeline Modal
+
+![](https://i.imgur.com/Oey4Mof.png)
