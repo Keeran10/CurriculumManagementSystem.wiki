@@ -16,7 +16,7 @@ Run the installer and follow the instructions below.
 
 <a href="https://imgur.com/4WzDcX9"><img src="https://i.imgur.com/4WzDcX9.png" title="source: imgur.com" /></a>
 
-Choose **MySQL Server 5.7.25** only. Note, you have to filter through previous releases to see versions other than 8.0.
+Choose **MySQL Server 5.7.27** only. Note, you have to filter through previous releases to see versions other than 8.0.
 <a href="https://imgur.com/sy6Nadc"><img src="https://i.imgur.com/sy6Nadc.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/3OJxZLl"><img src="https://i.imgur.com/3OJxZLl.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/YmcKNvN"><img src="https://i.imgur.com/YmcKNvN.png" title="source: imgur.com" /></a>
