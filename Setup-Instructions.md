@@ -1,6 +1,6 @@
 ### Docker
 
-Refer to instructions on wiki page **Docker Environment**.
+Refer to instructions on wiki page **[Docker Environment](https://github.com/Keeran10/CurriculumManagementSystem/wiki/Docker-Environment)**.
 
 ### Local
 
