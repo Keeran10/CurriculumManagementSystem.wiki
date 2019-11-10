@@ -1,5 +1,5 @@
 ## Local Setup
-We will be using MySQL 5.7 for this project because its available for both Windows and MacOS. Here is the download link:
+MySQL 5.7 Setup for both Windows and MacOS. Here is the download link:
 [MySQL 5.7.27](https://dev.mysql.com/downloads/mysql/5.7.html#downloads)
 
 ### Windows
