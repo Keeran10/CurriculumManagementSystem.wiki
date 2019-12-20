@@ -5,7 +5,9 @@
 3. Open **Docker Terminal** inside our project root.
 
 4. Run the following commands:
+
 4.1 `docker pull mysql:5.7`: adds a MySQL 5.7 image to your docker.
+
 4.2 `docker images`: verify that MySQL 5.7 has been installed.
 
 4.3 `docker run -p 3306:3306 --name database -e MYSQL_ROOT_PASSWORD=soen490 -d mysql:5.7`: Runs a MySQL container named "database". 
@@ -20,19 +22,26 @@
 5. Execute `mvn clean install` in the IDE terminal. Make sure you have a `target/cms-api.jar` in `root` afterwards.
 
 6. Flip the following into the docker variables for the Angular client in VS Code:
+
 6.1 inside `backend-api.service.ts`: switch localhost to 192.168.99.100 by commenting them out.
 ![image](https://user-images.githubusercontent.com/19395031/71220478-9b0d4b80-2296-11ea-8199-4ad530842ed3.png)
+
 6.2 inside `search-page.component.html`: comment out the following lines to use 192.168.99.100 instead (right below).
 ![image](https://user-images.githubusercontent.com/19395031/71220450-7dd87d00-2296-11ea-9a6f-485d8a55b124.png) 
 
 7. Remove the "database" container as it will intefere with your docker-compose file. Note that step 4 served its purpose when step 5 was successful. Therefore, remove that container by doing the following:
+
 7.1 `docker ps -a`: copy the container_id presented for "database"
+
 7.2 `docker container stop container_id`: paste the container_id from above to stop the working "database" container.
+
 7.3 `docker rm container_id`: paste the container_id from above to remove the container.
 
 8. Run the following commands:
+
 8.1 `docker-compose build`: runs the docker-compose.yml in root to create docker images <br>
 ![compose-build](https://user-images.githubusercontent.com/19395031/63628454-98496500-c5da-11e9-8ea8-742fc7e7c073.png)
+
 8.2 `docker-compose up`: creates the containers from the docker images <br>
 ![compose-up](https://user-images.githubusercontent.com/19395031/63628404-515b6f80-c5da-11e9-8cbd-5d108f184bae.png)
 
