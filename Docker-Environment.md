@@ -25,7 +25,11 @@
 - inside `search-page.component.html`: comment out the following lines to use 192.168.99.100 instead (right below).
 ![image](https://user-images.githubusercontent.com/19395031/71220450-7dd87d00-2296-11ea-9a6f-485d8a55b124.png) 
 
-7. Run the following commands:
+7. Remove the "database" container as it will intefere with your docker-compose file. Note that step 4 served its purpose when step 5 was successful. Therefore, remove that container by doing the following:
+- `docker ps -a`: copy the container_id presented for "database"
+- `docker rm container_id`: paste the container_id from above to remove the container.
+
+8. Run the following commands:
 - `docker-compose build`: runs the docker-compose.yml in root to create docker images <br>
 ![compose-build](https://user-images.githubusercontent.com/19395031/63628454-98496500-c5da-11e9-8ea8-742fc7e7c073.png)
 - `docker-compose up`: creates the containers from the docker images <br>
@@ -34,7 +38,7 @@
 - `Ctrl + C` followed by `docker-compose down`: closes down the containers. <br>
 ![compose-down](https://user-images.githubusercontent.com/19395031/63628422-6df7a780-c5da-11e9-833c-8ada9bdc9102.png)
 
-8. When docker is running, you can access the ports here (use `192.168.99.100:` instead of `localhost:` for Docker-Toolbox):
+9. When docker is running, you can access the ports here (use `192.168.99.100:` instead of `localhost:` for Docker-Toolbox):
 - `localhost:8080`: access to Spring back-end.<br>
 ![8080](https://user-images.githubusercontent.com/19395031/63628247-6edc0980-c5d9-11e9-8881-3b9deee0164c.png)
 - `localhost:4200`: access to Angular front-end.<br>
@@ -43,7 +47,7 @@
 ![workbench_connection](https://user-images.githubusercontent.com/19395031/63640692-51f31500-c671-11e9-93e5-caab86782452.png)<br>
 ![workbench_connected](https://user-images.githubusercontent.com/19395031/65375365-9a96f180-dc62-11e9-9f23-ead0877e7069.png)
 
-9. Other useful Docker commands:
+10. Other useful Docker commands:
 - `docker images`: displays all your images.
 - `docker ps -a`: displays all your containers.
 - `docker rm container_id`: removes container with given id.
