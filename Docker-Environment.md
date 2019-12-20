@@ -39,21 +39,21 @@
 
 8. Run the following commands:
 
-8.1 `docker-compose build`: runs the docker-compose.yml in root to create docker images <br>
+* 8.1 `docker-compose build`: runs the docker-compose.yml in root to create docker images <br>
 ![compose-build](https://user-images.githubusercontent.com/19395031/63628454-98496500-c5da-11e9-8ea8-742fc7e7c073.png)
 
-8.2 `docker-compose up`: creates the containers from the docker images <br>
+* 8.2 `docker-compose up`: creates the containers from the docker images <br>
 ![compose-up](https://user-images.githubusercontent.com/19395031/63628404-515b6f80-c5da-11e9-8cbd-5d108f184bae.png)
 
-8.3 `Ctrl + C` followed by `docker-compose down`: closes down the containers. <br>
+* 8.3 `Ctrl + C` followed by `docker-compose down`: closes down the containers. <br>
 ![compose-down](https://user-images.githubusercontent.com/19395031/63628422-6df7a780-c5da-11e9-833c-8ada9bdc9102.png)
 
 9. When docker is running, you can access the ports here (use `192.168.99.100:` instead of `localhost:` for Docker-Toolbox):
-9.1 `localhost:8080`: access to Spring back-end.<br>
+* 9.1 `localhost:8080`: access to Spring back-end.<br>
 ![8080](https://user-images.githubusercontent.com/19395031/63628247-6edc0980-c5d9-11e9-8881-3b9deee0164c.png)
-9.2 `localhost:4200`: access to Angular front-end.<br>
+* 9.2 `localhost:4200`: access to Angular front-end.<br>
 ![angular](https://user-images.githubusercontent.com/19395031/65375345-61f71800-dc62-11e9-8ffb-356d322afa76.png)
-9.3 `hostname:port=localhost:3306; username=soen490; pw=soen490`: access to MySQL in Workbench<br>
+* 9.3 `hostname:port=localhost:3306; username=soen490; pw=soen490`: access to MySQL in Workbench<br>
 ![workbench_connection](https://user-images.githubusercontent.com/19395031/63640692-51f31500-c671-11e9-93e5-caab86782452.png)<br>
 ![workbench_connected](https://user-images.githubusercontent.com/19395031/65375365-9a96f180-dc62-11e9-9f23-ead0877e7069.png)
 
