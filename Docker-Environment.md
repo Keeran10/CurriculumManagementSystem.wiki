@@ -14,10 +14,13 @@
 
 * 4.4 `docker ps -a`: Verify that you have a running "database" container. If this step doesn't work, try stopping your local MySQL as it might hijack port 3306. Since most of us are using docker-toolbox, this shouldn't be an issue as the port is on 192.168.99.100:3306 instead of localhost:3306. 
 
-* 4.5 flip your backend `application.properties` to the docker settings:
+* 4.5 toggle your backend `application.properties` to the docker settings:
  ![image](https://user-images.githubusercontent.com/19395031/71220125-7d8bb200-2295-11ea-8934-22d0f2506e90.png)
 
-* 4.6 Run your IntelliJ app and verify that the startup is successful.
+* 4.6 toggle these lines in `controllers` package to use Docker endpoint:
+![image](https://user-images.githubusercontent.com/19395031/71264091-52df3f00-2311-11ea-8d72-274d6a0c3a1a.png)
+
+* 4.7 Run your IntelliJ app and verify that the startup is successful.
 
 5. Execute `mvn clean install` in the IDE terminal. Make sure you have a `target/cms-api.jar` in `root` afterwards.
 
