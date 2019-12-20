@@ -27,6 +27,7 @@
 
 7. Remove the "database" container as it will intefere with your docker-compose file. Note that step 4 served its purpose when step 5 was successful. Therefore, remove that container by doing the following:
 - `docker ps -a`: copy the container_id presented for "database"
+- `docker container stop container_id`: paste the container_id from above to stop the working "database" container.
 - `docker rm container_id`: paste the container_id from above to remove the container.
 
 8. Run the following commands:
