@@ -7,7 +7,14 @@
 ### Back-End:
 ![image](https://user-images.githubusercontent.com/19395031/72227585-5bbbdd00-356c-11ea-9597-18317cf42fba.png)
 ![image](https://user-images.githubusercontent.com/19395031/72227592-72faca80-356c-11ea-8d56-8ca72b44df5b.png)
-![image](https://user-images.githubusercontent.com/19395031/72227601-8c037b80-356c-11ea-921b-74a33c81834f.png)
 
 ***
-### Iteration 8 (Release 2)
+## Iteration 8 (Release 2)
+
+### Front-End:
+![image](https://user-images.githubusercontent.com/19395031/73139388-a3963600-403b-11ea-8b33-be2390cb31be.png)
+
+### Back-End:
+![image](https://user-images.githubusercontent.com/19395031/73139328-0509d500-403b-11ea-979b-90106b441dd7.png)
+![image](https://user-images.githubusercontent.com/19395031/73139348-29fe4800-403b-11ea-882c-a71888c4fa90.png)
+![image](https://user-images.githubusercontent.com/19395031/73139371-6cc02000-403b-11ea-8be0-d4b442f0edab.png)
