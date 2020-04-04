@@ -11,7 +11,7 @@ Approval Pipeline Modal
 ![](https://i.imgur.com/Oey4Mof.png)
 
 Approval Pipeline Package Tracking
-![](https://imgur.com/NndqA4E)
+![](https://imgur.com/NndqA4E.png)
 
 Impact Statement Popup
 ![](https://i.imgur.com/hDSezGe.png)
