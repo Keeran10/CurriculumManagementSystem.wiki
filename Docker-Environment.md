@@ -29,9 +29,6 @@
 * 6.1 inside `backend-api.service.ts`: switch localhost to 192.168.99.100 by commenting them out.
 ![image](https://user-images.githubusercontent.com/19395031/71220478-9b0d4b80-2296-11ea-8199-4ad530842ed3.png)
 
-* 6.2 inside `search-page.component.html`: comment out the following lines to use 192.168.99.100 instead (right below).
-![image](https://user-images.githubusercontent.com/19395031/71220450-7dd87d00-2296-11ea-9a6f-485d8a55b124.png) 
-
 7. Remove the "database" container as it will intefere with your docker-compose file. Note that step 4 served its purpose when step 5 was successful. Therefore, remove that container by doing the following:
 
 * 7.1 `docker ps -a`: copy the container_id presented for "database"
